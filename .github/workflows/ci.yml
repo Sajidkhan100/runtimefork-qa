@@ -1,0 +1,28 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test API and UI routes
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+      - name: Evaluation
+        run: python scripts/evaluate.py --holdout
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t runtimefork .
+      - run: |
+          docker run --rm -d --name runtimefork -p 8000:8000 runtimefork
+          curl --retry 10 --retry-connrefused --retry-delay 1 --fail http://localhost:8000/health
+          docker stop runtimefork

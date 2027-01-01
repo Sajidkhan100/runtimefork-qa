@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "3.10": {
+      "url": "https://docs.python.org/3.10/objects.inv",
+      "sha256": "ece6952e136303d797672231d6564692b7fbc266dc71dabb74c2c3eed77de193",
+      "count": 8859
+    },
+    "3.11": {
+      "url": "https://docs.python.org/3.11/objects.inv",
+      "sha256": "373f88bbea95cc9989d5ba58ae8697121276819fa9b89b60f03439a65611bdf4",
+      "count": 9564
+    },
+    "3.12": {
+      "url": "https://docs.python.org/3.12/objects.inv",
+      "sha256": "633811e1a3e6be4b80da7ee0abc749a231767aff5f5fd7654accbda58f4f7835",
+      "count": 9754
+    },
+    "3.13": {
+      "url": "https://docs.python.org/3.13/objects.inv",
+      "sha256": "50929d3aa76be7f634b95522a81e6a1f9aa6bd338efbe2c49ea145f4025715df",
+      "count": 10188
+    },
+    "3.14": {
+      "url": "https://docs.python.org/3.14/objects.inv",
+      "sha256": "82269723c510b9cff53921fbc9341cc010fc9b46f45e9c4a1e5914bb8d0a6113",
+      "count": 10681
+    }
+  },
+  "retrieved_utc": "2027-01-01T04:06:12.706953+00:00",
+  "license": "https://docs.python.org/3/license.html",
+  "scope": "library/ Python-domain objects; factual symbol identifiers and doc paths only"
+}

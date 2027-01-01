@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RuntimeFork QA</title>
+<style>
+body{font:16px system-ui;background:#0d1422;color:#edf3ff;max-width:740px;margin:3rem auto;padding:0 1rem} h1{font-size:2.4rem;color:#8de8d7} section{background:#1a273b;border:1px solid #45576e;border-radius:12px;padding:1.4rem;margin:1rem 0}input,select,button{font:inherit;padding:.8rem;border-radius:7px;border:1px solid #8193a7;box-sizing:border-box}input{width:100%;margin:.7rem 0}button{background:#8de8d7;color:#142535;font-weight:bold;cursor:pointer;margin:1rem 0} a{color:#8de8d7}li{padding:.5rem 0}label{display:block;margin-top:.7rem}.warning{color:#ffd698}#summary{font-weight:bold}
+</style>
+<h1>RuntimeFork QA</h1><p>Retrieve actual Python documentation by minor version, without assuming the latest docs match your runtime.</p>
+<section><form id="form"><label for="query">Qualified API symbol or question containing it</label><input id="query" required maxlength="300" value="Where is itertools.batched documented?">
+<label for="version">Python minor version</label><select id="version"><option value="">Not specified</option><option>3.10</option><option>3.11</option><option>3.12</option><option>3.13</option><option>3.14</option></select><br><button>Find evidence</button></form></section>
+<section aria-live="polite"><div id="summary">Enter a symbol to compare versions.</div><ul id="sources"></ul><p class="warning" id="note"></p></section>
+<script>
+const el=id=>document.getElementById(id);
+el('form').addEventListener('submit',async e=>{
+ e.preventDefault(); el('sources').replaceChildren();el('note').textContent='';el('summary').textContent='Searching…';
+ try {const r=await fetch('/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:el('query').value,version:el('version').value})});const d=await r.json();
+ el('summary').textContent=d.error||d.message||d.status;
+ el('note').textContent=d.note||'';
+ for(const [v,record] of Object.entries(d.versions||{})){const li=document.createElement('li');li.textContent='Python '+v+': '+(record.removed?'listed as removed':record.indexed?'indexed':'not indexed')+' — ';const a=document.createElement('a');a.href=record.citation;a.textContent=(record.indexed||record.removed)?'documentation':'source inventory';a.target='_blank';a.rel='noopener noreferrer';li.append(a);el('sources').append(li)}
+ if(d.candidates?.length){el('note').textContent+=' Candidates: '+d.candidates.join(', ')}
+ }catch(e){el('summary').textContent='Could not reach the API.'}
+});
+</script></html>

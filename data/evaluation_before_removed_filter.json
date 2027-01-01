@@ -1,0 +1,126 @@
+{
+  "symbols": 55,
+  "cases": 330,
+  "specified_cases": 275,
+  "unspecified_cases": 55,
+  "runtime_versions": [
+    "3.10.22",
+    "3.11.18",
+    "3.12.16",
+    "3.13.5",
+    "3.14.11"
+  ],
+  "policies": {
+    "selective": {
+      "correct": 319,
+      "total": 330,
+      "accuracy": 0.9667,
+      "clarifications": 24,
+      "necessary_clarifications": 24,
+      "unnecessary_clarifications": 0,
+      "wrong_or_unsafe_assumptions": 11,
+      "answered": 306
+    },
+    "latest": {
+      "correct": 249,
+      "total": 330,
+      "accuracy": 0.7545,
+      "clarifications": 0,
+      "necessary_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "wrong_or_unsafe_assumptions": 81,
+      "answered": 330
+    },
+    "time_blind": {
+      "correct": 249,
+      "total": 330,
+      "accuracy": 0.7545,
+      "clarifications": 0,
+      "necessary_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "wrong_or_unsafe_assumptions": 81,
+      "answered": 330
+    },
+    "always_clarify": {
+      "correct": 294,
+      "total": 330,
+      "accuracy": 0.8909,
+      "clarifications": 55,
+      "necessary_clarifications": 27,
+      "unnecessary_clarifications": 28,
+      "wrong_or_unsafe_assumptions": 8,
+      "answered": 275
+    },
+    "exact_version": {
+      "correct": 294,
+      "total": 330,
+      "accuracy": 0.8909,
+      "clarifications": 55,
+      "necessary_clarifications": 27,
+      "unnecessary_clarifications": 28,
+      "wrong_or_unsafe_assumptions": 8,
+      "answered": 275
+    },
+    "latest_fallback": {
+      "correct": 295,
+      "total": 330,
+      "accuracy": 0.8939,
+      "clarifications": 0,
+      "necessary_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "wrong_or_unsafe_assumptions": 35,
+      "answered": 330
+    }
+  },
+  "documentation_runtime_mismatches": [
+    {
+      "symbol": "cgi",
+      "version": "3.13",
+      "runtime_present": false,
+      "indexed": true
+    },
+    {
+      "symbol": "cgi",
+      "version": "3.14",
+      "runtime_present": false,
+      "indexed": true
+    },
+    {
+      "symbol": "distutils",
+      "version": "3.12",
+      "runtime_present": false,
+      "indexed": true
+    },
+    {
+      "symbol": "distutils",
+      "version": "3.13",
+      "runtime_present": false,
+      "indexed": true
+    },
+    {
+      "symbol": "distutils",
+      "version": "3.14",
+      "runtime_present": false,
+      "indexed": true
+    },
+    {
+      "symbol": "imp",
+      "version": "3.12",
+      "runtime_present": false,
+      "indexed": true
+    },
+    {
+      "symbol": "imp",
+      "version": "3.13",
+      "runtime_present": false,
+      "indexed": true
+    },
+    {
+      "symbol": "imp",
+      "version": "3.14",
+      "runtime_present": false,
+      "indexed": true
+    }
+  ],
+  "scope": "Authored diagnostic symbol queries, runtime-probe oracle. No user traffic, no training. Not behavioral compatibility."
+}

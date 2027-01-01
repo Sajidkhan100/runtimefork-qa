@@ -1,0 +1,73 @@
+{
+  "3.12": {
+    "url": "https://docs.python.org/3.12/library/removed.html",
+    "sha256": "6d8937b2d234a57c9103e76f6a6ab877a273752d1174294345202372aae3ee57",
+    "pages": [
+      "library/asynchat.html",
+      "library/asyncore.html",
+      "library/distutils.html",
+      "library/imp.html",
+      "library/smtpd.html"
+    ]
+  },
+  "3.13": {
+    "url": "https://docs.python.org/3.13/library/removed.html",
+    "sha256": "545903d59dc03e80fcb08ec64b9f62a1f62e5ece4e2727a8265b0c620b475555",
+    "pages": [
+      "library/aifc.html",
+      "library/asynchat.html",
+      "library/asyncore.html",
+      "library/audioop.html",
+      "library/cgi.html",
+      "library/cgitb.html",
+      "library/chunk.html",
+      "library/crypt.html",
+      "library/distutils.html",
+      "library/imghdr.html",
+      "library/imp.html",
+      "library/mailcap.html",
+      "library/msilib.html",
+      "library/nis.html",
+      "library/nntplib.html",
+      "library/ossaudiodev.html",
+      "library/pipes.html",
+      "library/smtpd.html",
+      "library/sndhdr.html",
+      "library/spwd.html",
+      "library/sunau.html",
+      "library/telnetlib.html",
+      "library/uu.html",
+      "library/xdrlib.html"
+    ]
+  },
+  "3.14": {
+    "url": "https://docs.python.org/3.14/library/removed.html",
+    "sha256": "04ecaac4e684084cd24aaf60ec0b2d2f423cdc1a41dc3f34653aa40fdaa7cb97",
+    "pages": [
+      "library/aifc.html",
+      "library/asynchat.html",
+      "library/asyncore.html",
+      "library/audioop.html",
+      "library/cgi.html",
+      "library/cgitb.html",
+      "library/chunk.html",
+      "library/crypt.html",
+      "library/distutils.html",
+      "library/imghdr.html",
+      "library/imp.html",
+      "library/mailcap.html",
+      "library/msilib.html",
+      "library/nis.html",
+      "library/nntplib.html",
+      "library/ossaudiodev.html",
+      "library/pipes.html",
+      "library/smtpd.html",
+      "library/sndhdr.html",
+      "library/spwd.html",
+      "library/sunau.html",
+      "library/telnetlib.html",
+      "library/uu.html",
+      "library/xdrlib.html"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "symbols": 26,
+  "cases": 156,
+  "specified_cases": 130,
+  "unspecified_cases": 26,
+  "runtime_versions": [
+    "3.10.22",
+    "3.11.18",
+    "3.12.16",
+    "3.13.5",
+    "3.14.11"
+  ],
+  "policies": {
+    "selective": {
+      "correct": 152,
+      "total": 156,
+      "accuracy": 0.9744,
+      "clarifications": 16,
+      "necessary_clarifications": 14,
+      "unnecessary_clarifications": 2,
+      "wrong_or_unsafe_assumptions": 2,
+      "answered": 140
+    },
+    "latest": {
+      "correct": 105,
+      "total": 156,
+      "accuracy": 0.6731,
+      "clarifications": 0,
+      "necessary_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "wrong_or_unsafe_assumptions": 51,
+      "answered": 156
+    },
+    "time_blind": {
+      "correct": 107,
+      "total": 156,
+      "accuracy": 0.6859,
+      "clarifications": 0,
+      "necessary_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "wrong_or_unsafe_assumptions": 49,
+      "answered": 156
+    },
+    "always_clarify": {
+      "correct": 142,
+      "total": 156,
+      "accuracy": 0.9103,
+      "clarifications": 26,
+      "necessary_clarifications": 14,
+      "unnecessary_clarifications": 12,
+      "wrong_or_unsafe_assumptions": 2,
+      "answered": 130
+    },
+    "exact_version": {
+      "correct": 142,
+      "total": 156,
+      "accuracy": 0.9103,
+      "clarifications": 26,
+      "necessary_clarifications": 14,
+      "unnecessary_clarifications": 12,
+      "wrong_or_unsafe_assumptions": 2,
+      "answered": 130
+    },
+    "latest_fallback": {
+      "correct": 140,
+      "total": 156,
+      "accuracy": 0.8974,
+      "clarifications": 0,
+      "necessary_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "wrong_or_unsafe_assumptions": 16,
+      "answered": 156
+    }
+  },
+  "documentation_runtime_mismatches": [
+    {
+      "symbol": "hashlib.sha256",
+      "version": "3.10",
+      "runtime_present": true,
+      "indexed": false
+    },
+    {
+      "symbol": "re.Pattern",
+      "version": "3.10",
+      "runtime_present": true,
+      "indexed": false
+    }
+  ],
+  "scope": "Authored diagnostic symbol queries, runtime-probe oracle. No user traffic, no training. Not behavioral compatibility."
+}
