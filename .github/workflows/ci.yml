@@ -24,5 +24,5 @@ jobs:
       - run: docker build -t runtimefork .
       - run: |
           docker run --rm -d --name runtimefork -p 8000:8000 runtimefork
-          curl --retry 10 --retry-connrefused --retry-delay 1 --fail http://localhost:8000/health
+          curl --retry 15 --retry-all-errors --retry-delay 1 --max-time 5 --fail http://127.0.0.1:8000/health || { docker logs runtimefork; exit 1; }
           docker stop runtimefork
